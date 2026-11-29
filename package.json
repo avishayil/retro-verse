@@ -472,15 +472,15 @@
   "devDependencies": {
     "@emulatorjs/core-melonds": "4.2.3",
     "@thenick775/mgba-wasm": "1.1.1",
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.7",
     "@types/vscode": "~1.95.0",
     "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^4.1.0",
-    "7zip-min": "^3.0.1",
+    "@vscode/vsce": "^4.1.1",
+    "7zip-min": "^3.0.3",
     "esbuild": "^0.28.2",
-    "playwright-core": "^1.65.0",
+    "playwright-core": "^1.65.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "@emulatorjs/emulatorjs": "file:./scripts/stubs/emulatorjs"
